@@ -1,0 +1,71 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-ink-900 text-slate-200 font-sinhala antialiased;
+    background-image:
+      radial-gradient(1000px 500px at 12% -10%, rgba(245, 158, 11, 0.08), transparent 60%),
+      radial-gradient(900px 500px at 100% 0%, rgba(20, 184, 166, 0.08), transparent 60%);
+    background-attachment: fixed;
+  }
+  ::selection {
+    background: rgba(245, 158, 11, 0.3);
+  }
+  .katex {
+    font-size: 1.02em;
+  }
+  .katex-display {
+    @apply my-2 overflow-x-auto overflow-y-hidden py-1;
+  }
+}
+
+@layer components {
+  .panel {
+    @apply rounded-2xl border border-white/10 bg-ink-800/70 backdrop-blur-sm;
+  }
+  .chip {
+    @apply inline-flex items-center gap-1.5 rounded-full border border-white/10 bg-white/5 px-2.5 py-1 text-[11px] font-medium text-slate-300;
+  }
+  .btn {
+    @apply inline-flex items-center justify-center gap-1.5 rounded-lg border border-white/10 bg-white/5 px-3 py-1.5 text-xs font-medium text-slate-200 transition hover:border-ember/50 hover:bg-ember/10 hover:text-ember disabled:opacity-40;
+  }
+  .btn-on {
+    @apply border-ember/60 bg-ember/15 text-ember;
+  }
+  .input-range {
+    @apply h-1.5 w-full cursor-pointer appearance-none rounded-full bg-white/15 accent-ember;
+  }
+  .label-si {
+    @apply text-[11px] font-medium tracking-wide text-slate-400;
+  }
+  .num {
+    @apply font-mono text-[12px] tabular-nums text-slate-100;
+  }
+}
+
+/* thin scrollbars for the drawer / lists */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(255, 255, 255, 0.18) transparent;
+}
+*::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+*::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.16);
+  border-radius: 99px;
+}
+
+/* KaTeX inside dark theme */
+.katex,
+.katex .mord,
+.katex .mbin,
+.katex .mrel {
+  color: inherit;
+}

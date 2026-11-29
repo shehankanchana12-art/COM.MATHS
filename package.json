@@ -1,0 +1,34 @@
+{
+  "name": "combined-maths-sinhala",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "සංයුක්ත ගණිතය — Interactive G.C.E. A/L Combined Mathematics lab (Sinhala Medium)",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc -b --noEmit false"
+  },
+  "dependencies": {
+    "@react-three/fiber": "8.17.10",
+    "katex": "0.16.11",
+    "lucide-react": "0.468.0",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "react-katex": "3.0.1",
+    "three": "0.170.0"
+  },
+  "devDependencies": {
+    "@types/katex": "0.16.7",
+    "@types/react": "18.3.12",
+    "@types/react-dom": "18.3.1",
+    "@types/three": "0.170.0",
+    "@vitejs/plugin-react": "4.3.4",
+    "autoprefixer": "10.4.20",
+    "postcss": "8.4.49",
+    "tailwindcss": "3.4.15",
+    "typescript": "5.6.3",
+    "vite": "5.4.11"
+  }
+}
