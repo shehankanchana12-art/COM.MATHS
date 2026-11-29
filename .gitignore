@@ -6,3 +6,6 @@ dist-ssr
 .vite
 *.log
 *.tsbuildinfo
+
+# local verification screenshots
+artifacts/
