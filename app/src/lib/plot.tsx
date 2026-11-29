@@ -85,6 +85,7 @@ export function PlotCanvas({
     canvas.width = w * dpr;
     canvas.height = height * dpr;
     canvas.style.width = `${w}px`;
+    canvas.style.maxWidth = '100%';
     canvas.style.height = `${height}px`;
     const ctx = canvas.getContext('2d');
     if (!ctx) return;
@@ -245,7 +246,7 @@ export function PlotCanvas({
   };
 
   return (
-    <div ref={wrapRef} className={`relative w-full ${className}`}>
+    <div ref={wrapRef} className={`relative w-full max-w-full overflow-hidden ${className}`}>
       <canvas
         ref={canvasRef}
         style={{ cursor: dragging ? 'grabbing' : cursor, touchAction: 'none' }}

@@ -47,7 +47,7 @@ export default function ComplexLab({ onStudy }: { onStudy: () => void }) {
         </button>
       </div>
 
-      <div className="grid gap-3 lg:grid-cols-[1.5fr_1fr]">
+      <div className="grid grid-cols-1 gap-3 lg:grid-cols-[1.5fr_1fr]">
         <Card title={<span>ආගන්ඩ් තලය <span className="font-serifSi text-[10px] italic text-teal">(Argand diagram)</span></span>} right={<span className="chip"><MousePointer2 size={10} /> z අදින්න</span>}>
           <PlotCanvas
             xMin={-6}
@@ -149,7 +149,7 @@ export default function ComplexLab({ onStudy }: { onStudy: () => void }) {
             cursor="grab"
           />
 
-          <div className="mt-3 grid gap-2 sm:grid-cols-2">
+          <div className="mt-3 grid grid-cols-1 gap-2 sm:grid-cols-2">
             {mode === 'roots' && <Slider label="n (මූල ගණන)" en="n-th roots" value={n} min={2} max={12} step={1} onChange={setN} />}
             {mode === 'demoivre' && <Slider label="බලය n" en="power" value={power} min={-6} max={8} step={1} onChange={setPower} />}
             {mode === 'locus' && (

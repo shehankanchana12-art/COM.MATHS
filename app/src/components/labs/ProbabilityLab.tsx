@@ -80,7 +80,7 @@ export default function ProbabilityLab({ onStudy }: { onStudy: () => void }) {
         </button>
       </div>
 
-      <div className="grid gap-3 lg:grid-cols-[1.55fr_1fr]">
+      <div className="grid grid-cols-1 gap-3 lg:grid-cols-[1.55fr_1fr]">
         {mode === 'venn' && (
           <Card title={<span>වෙන් රූපය <span className="font-serifSi text-[10px] italic text-teal">(Venn diagram)</span></span>}>
             <PlotCanvas

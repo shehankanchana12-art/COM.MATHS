@@ -87,7 +87,7 @@ export default function CalculusLab({ onStudy }: { onStudy: () => void }) {
         </button>
       </div>
 
-      <div className="grid gap-3 lg:grid-cols-[1.55fr_1fr]">
+      <div className="grid grid-cols-1 gap-3 lg:grid-cols-[1.55fr_1fr]">
         <Card
           title={
             <span>
@@ -193,11 +193,11 @@ export default function CalculusLab({ onStudy }: { onStudy: () => void }) {
           )}
 
           <div className="mt-3 space-y-2">
-            <div className="grid gap-2 sm:grid-cols-2">
+            <div className="grid grid-cols-1 gap-2 sm:grid-cols-2">
               <Slider label="x = a හි ස්පර්ශක ලක්ෂ්‍යය" en="tangent point" value={aC} min={fn.xMin + 0.05} max={fn.xMax - 0.05} step={0.01} onChange={setA} />
               <Slider label="පහළ සීමාව (a)" en="lower limit" value={lo} min={fn.xMin + 0.05} max={hi - 0.1} step={0.01} onChange={setA} />
             </div>
-            <div className="grid gap-2 sm:grid-cols-2">
+            <div className="grid grid-cols-1 gap-2 sm:grid-cols-2">
               <Slider label="ඉහළ සීමාව (b)" en="upper limit" value={hi} min={lo + 0.1} max={fn.xMax - 0.05} step={0.01} onChange={setB} />
               <Slider label="කොටස් ගණන (n)" en="sub-intervals" value={n} min={2} max={40} step={1} onChange={setN} />
             </div>

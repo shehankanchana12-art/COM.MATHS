@@ -76,7 +76,7 @@ export default function CollisionsLab({ onStudy }: { onStudy: () => void }) {
         </button>
       </div>
 
-      <div className="grid gap-3 lg:grid-cols-[1.55fr_1fr]">
+      <div className="grid grid-cols-1 gap-3 lg:grid-cols-[1.55fr_1fr]">
         <Card
           title={<span>{mode === 'collision' ? 'එක්-මාන ගැටුම' : 'සිරස් වෘත්තයේ චලිතය'} <span className="font-serifSi text-[10px] italic text-teal">({mode === 'collision' ? '1-D impact' : 'vertical circle'})</span></span>}
           right={
@@ -167,7 +167,7 @@ export default function CollisionsLab({ onStudy }: { onStudy: () => void }) {
             />
           )}
 
-          <div className="mt-3 grid gap-2 sm:grid-cols-2">
+          <div className="mt-3 grid grid-cols-1 gap-2 sm:grid-cols-2">
             {mode === 'collision' ? (
               <>
                 <Slider label="m₁" value={m1} min={0.5} max={8} step={0.1} onChange={setM1} unit=" kg" />

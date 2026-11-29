@@ -64,7 +64,7 @@ export default function StaticsLab({ onStudy }: { onStudy: () => void }) {
         </div>
       </div>
 
-      <div className="grid gap-3 lg:grid-cols-[1.55fr_1fr]">
+      <div className="grid grid-cols-1 gap-3 lg:grid-cols-[1.55fr_1fr]">
         <Card
           title={<span>බල රූපය <span className="font-serifSi text-[10px] italic text-teal">(Free-body diagram)</span></span>}
           right={<span className="chip"><ArrowDownToLine size={10} /> {explode ? 'බල විභේදනය සක්‍රීයයි' : 'සම්පූර්ණ බල'}</span>}

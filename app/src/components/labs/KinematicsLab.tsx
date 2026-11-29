@@ -97,7 +97,7 @@ export default function KinematicsLab({ onStudy }: { onStudy: () => void }) {
         </button>
       </div>
 
-      <div className="grid gap-3 lg:grid-cols-[1.55fr_1fr]">
+      <div className="grid grid-cols-1 gap-3 lg:grid-cols-[1.55fr_1fr]">
         <Card
           title={
             <span>
@@ -144,7 +144,7 @@ export default function KinematicsLab({ onStudy }: { onStudy: () => void }) {
                   text((t1 + t2) / 2, v1 / 2, `s = ${nf(disp, 2)} m`, C.teal, -30, 0);
                 }}
               />
-              <div className="mt-3 grid gap-2 sm:grid-cols-2">
+              <div className="mt-3 grid grid-cols-1 gap-2 sm:grid-cols-2">
                 <Slider label="ආරම්භක ප්‍රවේගය u" en="initial velocity" value={u} min={0} max={20} step={0.5} onChange={setU} unit=" m/s" />
                 <Slider label="ත්වරණය a" en="acceleration" value={acc} min={-4} max={6} step={0.2} onChange={setAcc} unit=" m/s²" />
                 <Slider label="ත්වරණ කාලය t₁" en="accel. duration" value={t1} min={0.5} max={10} step={0.5} onChange={setT1} unit=" s" />
@@ -190,7 +190,7 @@ export default function KinematicsLab({ onStudy }: { onStudy: () => void }) {
                   void sy;
                 }}
               />
-              <div className="mt-3 grid gap-2 sm:grid-cols-2">
+              <div className="mt-3 grid grid-cols-1 gap-2 sm:grid-cols-2">
                 <Slider label="ව්‍යාපන ප්‍රවේගය u" en="speed of projection" value={pu} min={5} max={45} step={1} onChange={setPu} unit=" m/s" />
                 <Slider label="ව්‍යාපන කෝණය α" en="angle of projection" value={pa} min={5} max={85} step={1} onChange={setPa} unit="°" />
                 <Slider label="තලයේ ආනතිය β" en="plane inclination" value={beta} min={0} max={40} step={1} onChange={setBeta} unit="°" />
@@ -238,7 +238,7 @@ export default function KinematicsLab({ onStudy }: { onStudy: () => void }) {
                   }
                 }}
               />
-              <div className="mt-3 grid gap-2 sm:grid-cols-2">
+              <div className="mt-3 grid grid-cols-1 gap-2 sm:grid-cols-2">
                 <Slider label="බෝට්ටු වේගය (ස්ථිති ජලයේ) v_b" en="boat speed" value={vb} min={1} max={12} step={0.2} onChange={setVb} unit=" m/s" />
                 <Slider label="ගංගා ප්‍රවාහය v_r" en="current" value={vr} min={0} max={8} step={0.2} onChange={setVr} unit=" m/s" />
                 <Slider label="ධාරාවට සාපේක්ෂ කෝණය φ" en="heading angle" value={phi} min={20} max={160} step={1} onChange={setPhi} unit="°" />
